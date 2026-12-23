@@ -1,639 +1,157 @@
-
-Gemini
-New chat
-Library
-Images
-Scheduled
-Students
-
-More
-New notebook
-Untitled notebook
-التمويل الكمي: نموذج تسعير الخيارات ذات الحدين
-الproduits dérivés et théorie du portefeuille
-All notebooks
-Créer son CV en ligne
-Création portfolio IA
-Candidature Stage IA Btechnologie
-`pathlib`: Manipulation de chemins Python
-Clarifying the Request
-Erreur Langchain Ollama
-Apache Hadoop Course Request Failed
-Hadoop Course Continuation Request
-Presentation Division and Speaker Notes
-Stages PFE Data et IA Maroc
-Comprendre le payload dans Swagger
-Correction d'une erreur PowerShell Docker
-Refonte du style de page de garde LaTeX
-Meanings of "Keep Going"
-dis moi comment tester ce url : curl http://localhost:8000/health
-Comprendre la commande pytest -v
-Résolution Erreur Installation Pandas
-البحث عن مكان غير موجود
-استفسار عن التراص والطبقات
-GCP Data Pipeline Setup & Coding
-Créer un projet GCP pas à pas
-`pip install -r` vs `pip install`
-Kafka : De 25 à 10 connexions
-Conversation with Gemini
-comment faire Crée une page CV en ligne, à ton nom
-
-→ Copie son lien
-
-→ Colle-le dans le corps de ton mail, dans tes messages LinkedIn et dans ta signature
-
-
-Pour créer une page CV en ligne à ton nom (type prenom-nom.github.io, notion.site, ton-domaine.com), le plus efficace est de choisir une option adaptée à ton profil technique, puis de soigner l’intégration dans tes mails et LinkedIn.
-
-1. Choisir la bonne méthode de création
-Option	Idéal pour	URL typique	Avantages / Limites
-GitHub Pages (HTML/CSS ou Astro/React)	Profils tech / Data / IA	username.github.io	Gratuit, contrôle total, crédible auprès des recruteurs techniques ; demande un peu de maintenance.
-Notion (page publique)	Itérations rapides, cas d’études	...notion.site	Très rapide à mettre à jour ; design plus « doc » qu’un site vitrine.
-Constructeur no-code (Framer, Carrd, Canva)	Design soigné sans code	...framer.website / domaine custom	Rapide et visuel ; parfois limité ou payant pour un domaine propre.
-Domaine personnel (prenomnom.dev / .me)	Branding long terme	prenomnom.dev	Lien mémorable et pérenne ; coût annuel d’hébergement/DNS.
-2. Structurer la page pour qu’elle soit utile en 30 secondes
-En-tête clair : nom, titre ciblé, localisation, disponibilité, bouton Télécharger le CV (PDF) et liens (GitHub, LinkedIn, e-mail).
-
-Accroche courte : 2–3 lignes sur ce que tu sais faire et le type de poste/stage visé.
-
-Projets clés : 2 à 4 réalisations max avec contexte, stack, résultat mesurable et lien vers le dépôt/démo.
-
-Expériences & formation : synthétiques, orientées impact.
-
-Preuve de fiabilité : garde le PDF téléchargeable à jour (certains ATS ou recruteurs en ont encore besoin).
-
-3. Publier et copier le lien
-Déploie la page (ex. push sur le dépôt username.github.io et activation de GitHub Pages, ou clic sur Share → Publish dans Notion).
-
-Vérifie l’affichage sur mobile et desktop, le temps de chargement et les liens cassés.
-
-Copie l’URL propre (sans paramètres de suivi).
-
-4. Intégrer le lien là où ça compte
-Corps de mail (candidature) : place le lien juste après ta phrase d’accroche ou en fin de pitch, avec un ancrage explicite (ex. « Portfolio & CV interactif : [lien] ») plutôt qu’un lien nu perdu.
-
-Messages LinkedIn : mets le lien dans le premier message ou en réponse courte si tu as déjà engagé la conversation ; ajoute-le aussi dans la section Contact de ton profil.
-
-Signature e-mail : ajoute une ligne compacte sous ton nom et ton titre :
-Prénom Nom — Titre | Portfolio : https://... | GitHub : https://...
-
-5. Checklist avant envoi
-[ ] Le titre de l’onglet (<title>) contient ton nom et ton ciblage.
-
-[ ] Le PDF téléchargeable correspond exactement à la version web.
-
-[ ] Aucune donnée sensible (adresse exacte, téléphone personnel si tu préfères le garder privé).
-
-[ ] Test d’envoi d’un mail à toi-même pour vérifier que la signature ne casse pas sur mobile.
-
-voici une version de mon cv , je veux votre remarques + comment le transmetre en lien avec github pages
-
-Ton CV a une vraie base technique pour un PFE de 6 mois en Data Engineering / IA (Kafka, dbt, Feast, BigQuery, Airflow, RAG local, MLflow, Docker). Les points les plus forts sont FraudGuard (pipeline bout-en-bout) et DataSentinel (architecture Medallion + qualité), mais il reste plusieurs défauts de forme, de cohérence et de preuve d'impact qui peuvent te faire perdre des entretiens.   
-JIHANE_MARZAQ_CV_PFE (2).pdf
-
-1. Remarques sur le CV
-Corrections urgentes (fond & cohérence)
-Coquilles & fautes visibles :
-
-« Á la recherche » → « À la recherche ».
-
-« Quen 2.5 » → « Qwen 2.5 ».
-
-« Матос » sous DataSentinel → « Maroc » (ou supprime la mention géographique si inutile sur un projet).
-
-« Lang Chain » → « LangChain » (harmoniser avec la section compétences).
-
-Ponctuation / séparateurs : manque d'espace ou séparateur manquant entre téléphone et e-mail (+212 655 356 017 jihanemarzaq92@gmail.com) et manque de deux-points/séparateurs dans Machine Learning, IA, LLM & NLP.
-
-Incohérences chronologiques / de niveau :
-
-Formation : 2024 – Présent en cycle ingénieur alors que la mention « dernière année » apparaît dans le profil (à vérifier selon le calendrier réel de l'ENSA Safi).
-
-Expériences : l'ordre est inversé ou déséquilibré (2026, puis 2024-2025, puis 2023, alors que le stage Yancode Academy n'a pas d'année visible dans l'extraction).
-
-Compétences vs preuves : Spark et Databricks figurent dans Data Engineering sans apparaître dans tes expériences ou projets ; CI/CD est listé sans détail concret (GitHub Actions, etc.).
-
-Anglais : « intermédiaire » est parfois perçu comme un frein sur des équipes tech/IA (surtout si la doc est en anglais) ; si tu lis/écris bien la doc technique, reformule plutôt de façon honnête mais plus rassurante (ex. « Intermédiaire (lecture technique fluide) » ou vise un niveau B2).
-
-
-JIHANE_MARZAQ_CV_PFE (2).pdf
-Impact & mise en page
-Ajouter des métriques : sur FraudGuard, DataSentinel et Chat with PDF, indique ce qui est mesurable (volume de transactions/lignes, latence, recall/précision ou PR-AUC, temps de déploiement/test) quand tu as les chiffres exacts.
-
-Hiérarchie PFE : mets en avant tes 2–3 projets les plus alignés avec le poste visé (si tu candidates en Data Engineering, garde FraudGuard + DataSentinel + Météo en tête ; si c'est IA/LLM, remonte Chat with PDF et AURA).
-
-Localisation : tu indiques Salé, Maroc en en-tête et Safi pour l'école — c'est cohérent si tu es mobile sur Casablanca/Rabat/Safi/remote, précise-le dans l'accroche si besoin.
-
-
-JIHANE_MARZAQ_CV_PFE (2).pdf
-2. Publier et transmettre le CV via GitHub Pages
-Pour éviter de renvoyer un PDF lourd ou figé à chaque relance, héberge une version web (HTML/CSS léger ou générateur statique) et garde un bouton de téléchargement vers le PDF nettoyé.
-
-Étape A — Mettre la page en ligne sur GitHub Pages
-Crée un dépôt public nommé jihane-marzaq.github.io (ou un dépôt dédié cv-en-ligne activé dans Settings → Pages).
-
-Place un index.html (CV web responsive + lien/bouton cv.pdf dans le même dépôt) et pousse sur la branche main.
-
-Dans Settings → Pages, sélectionne la source (Deploy from a branch → main / / (root)), puis attends la publication de l'URL ([https://jihane-marzaq.github.io/](https://jihane-marzaq.github.io/)).
-
-Règle de mise à jour : dès que tu modifies cv.pdf ou index.html, un simple git push met à jour le lien partout (mails, LinkedIn, signature) sans changer l'URL.
-
-Étape B — Comment le transmettre selon le canal
-Candidature par mail :
-
-Résume ton profil en 3 lignes + lien direct vers la page CV ([https://jihane-marzaq.github.io/](https://jihane-marzaq.github.io/)).
-
-Joins le PDF uniquement si le formulaire/recruteur le demande ou pour passer un ATS ; sinon, la page + le bouton de téléchargement intégré suffisent.
-
-Messages LinkedIn : envoie un message court avec ton ciblage (stage PFE 6 mois Data Engineering / IA), 1 preuve (FraudGuard/DataSentinel) et l'URL propre.
-
-Signature mail : garde une ligne sobre avec ton nom, CV en ligne (lien), GitHub et LinkedIn.
-
-Étape C — Confidentialité avant publication
-Retire le numéro de téléphone si tu préfères limiter le démarchage sur une page publique (garde l'e-mail ou un formulaire).
-
-Vérifie qu'aucun secret, clé API ou capture interne (OCP / projets) n'est exposé dans le dépôt GitHub.
-
-Si tu veux, on peut réécrire ensemble l'accroche et les puces de FraudGuard / DataSentinel en version FR/EN avant le premier push.
-
-alors je vois que ce qu'on dois faire est : creer un index.html qui contient le cv+ le repo+push+l'heberger , n'est ce pas si ça , donne moi le fichier html et tous les autres etapes comment le faire pas a pas
-
-Ton fichier HTML est prêt !
-
-HTML icon
-index
- HTML 
-C'est exactement ça : 1 fichier index.html + ton PDF (cv.pdf) dans un dépôt GitHub + git push + activation de GitHub Pages. J'ai déjà corrigé les coquilles repérées dans ton CV (À, Qwen 2.5, LangChain, séparateurs et structure responsive) et ajouté un bouton Télécharger le PDF qui pointe vers cv.pdf.   
-JIHANE_MARZAQ_CV_PFE (2).pdf
-
-Voici les étapes exactes pour le mettre en ligne en moins de 5 minutes :
-
-Étape 1 — Créer le dépôt sur GitHub
-Va sur github.com et connecte-toi à ton compte jihane-marzaq.
-
-Clique sur New (nouveau dépôt).
-
-Nomme le dépôt exactement :
-jihane-marzaq.github.io
-(ce nom spécial te donne directement l'URL courte [https://jihane-marzaq.github.io/](https://jihane-marzaq.github.io/)).
-
-Laisse le dépôt en Public, ne coche rien d'autre (pas de README nécessaire), puis clique sur Create repository.
-
-Étape 2 — Préparer ton dossier local
-Crée un dossier sur ton PC (ex. cv-en-ligne) et mets-y deux fichiers :
-
-Le fichier index.html téléchargé ci-dessus.
-
-Ton CV PDF corrigé, renommé exactement cv.pdf (le bouton « Télécharger le PDF » pointe dessus).
-
-Étape 3 — Envoyer les fichiers sur GitHub (push)
-Ouvre un terminal dans ce dossier (cv-en-ligne) et exécute :
-
-Bash
-git init
-git add index.html cv.pdf
-git commit -m "Initial commit: CV en ligne"
-git branch -M main
-git remote add origin https://github.com/jihane-marzaq/jihane-marzaq.github.io.git
-git push -u origin main
-Étape 4 — Activer l'hébergement (GitHub Pages)
-Sur la page de ton dépôt GitHub, va dans Settings → Pages (menu de gauche).
-
-Sous Build and deployment / Source, choisis Deploy from a branch.
-
-Sélectionne la branche main et le dossier / (root), puis clique sur Save.
-
-Attends 1 à 2 minutes, puis recharge la page : ton lien [https://jihane-marzaq.github.io/](https://jihane-marzaq.github.io/) apparaît en haut.
-
-Étape 5 — Mettre à jour plus tard
-À chaque fois que tu modifies index.html ou cv.pdf, il suffit de faire :
-
-Bash
-git add .
-git commit -m "Mise à jour CV"
-git push
-Le site se mettra à jour automatiquement au même lien, sans toucher à tes mails, à ta signature ni à LinkedIn.
-
-(Astuce : si tu ne veux pas utiliser le terminal, tu peux aussi cliquer sur Add file → Upload files directement dans ton dépôt GitHub pour glisser index.html et cv.pdf, puis cliquer sur Commit changes.)
-
-
-
-
-
-
-
-Gemini is AI and can make mistakes.
-
-Processed and analyzed in code
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jihane Marzaq — CV Data Engineering & IA</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #1d4ed8;
-      --accent-soft: #eff6ff;
-      --border: #e2e8f0;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding: 2rem 1rem;
-    }
-
-    .container {
-      max-width: 920px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2.25rem;
-      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
-    }
-
-    header {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 1.25rem;
-      border-bottom: 2px solid var(--border);
-      padding-bottom: 1.5rem;
-      margin-bottom: 1.75rem;
-    }
-
-    .header-main h1 {
-      font-size: 2rem;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.25rem;
-    }
-
-    .subtitle {
-      color: var(--accent);
-      font-weight: 600;
-      font-size: 1.05rem;
-      margin-bottom: 0.65rem;
-    }
-
-    .contact {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem 1.2rem;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .contact a {
-      color: var(--text);
-      text-decoration: none;
-      border-bottom: 1px solid transparent;
-    }
-
-    .contact a:hover {
-      color: var(--accent);
-      border-bottom-color: var(--accent);
-    }
-
-    .actions {
-      display: flex;
-      gap: 0.6rem;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      padding: 0.6rem 1rem;
-      border-radius: 8px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      text-decoration: none;
-      border: 1px solid var(--accent);
-      transition: 0.2s ease;
-      cursor: pointer;
-    }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-    }
-
-    .btn-primary:hover { background: #1e40af; }
-
-    .btn-secondary {
-      background: var(--accent-soft);
-      color: var(--accent);
-    }
-
-    .btn-secondary:hover { background: #dbeafe; }
-
-    section { margin-bottom: 1.8rem; }
-
-    h2 {
-      font-size: 1.12rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.35rem;
-      margin-bottom: 1rem;
-    }
-
-    .summary {
-      color: var(--muted);
-      font-size: 0.96rem;
-    }
-
-    .item {
-      margin-bottom: 1.15rem;
-    }
-
-    .item:last-child { margin-bottom: 0; }
-
-    .item-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.35rem 1rem;
-    }
-
-    .item-title {
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--text);
-    }
-
-    .item-meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
-
-    .item-sub {
-      font-size: 0.88rem;
-      color: var(--accent);
-      font-weight: 500;
-      margin-bottom: 0.3rem;
-    }
-
-    ul {
-      padding-left: 1.2rem;
-      color: var(--muted);
-      font-size: 0.93rem;
-    }
-
-    li { margin-bottom: 0.28rem; }
-
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.85rem;
-    }
-
-    .skill-card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 0.85rem 1rem;
-      font-size: 0.9rem;
-    }
-
-    .skill-card strong {
-      display: block;
-      color: var(--text);
-      margin-bottom: 0.25rem;
-    }
-
-    footer {
-      margin-top: 2rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    @media (max-width: 640px) {
-      .container { padding: 1.35rem; }
-      .header-main h1 { font-size: 1.65rem; }
-    }
-
-    @media print {
-      body { background: #fff; padding: 0; }
-      .container { border: none; box-shadow: none; padding: 0; max-width: 100%; }
-      .actions, footer { display: none; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jihane Marzaq — CV Data Engineering &amp; IA</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: #f8fafc; color: #0f172a; line-height: 1.55; padding: 2rem 1rem; }
+  .container { max-width: 920px; margin: 0 auto; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 2.25rem; box-shadow: 0 10px 30px rgba(15,23,42,.06); }
+  header { border-bottom: 2px solid #e2e8f0; padding-bottom: 1.5rem; margin-bottom: 1.75rem; }
+  h1 { font-size: 2rem; }
+  .subtitle { color: #1d4ed8; font-weight: 600; margin-bottom: .65rem; }
+  .contact { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; font-size: .9rem; color: #475569; }
+  .contact a { color: #0f172a; text-decoration: none; }
+  .contact a:hover { color: #1d4ed8; }
+  .actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+  .btn { padding: .6rem 1rem; border-radius: 8px; font: 600 .9rem inherit; font-family: inherit; text-decoration: none; border: 1px solid #1d4ed8; cursor: pointer; }
+  .primary { background: #1d4ed8; color: #fff; }
+  .secondary { background: #eff6ff; color: #1d4ed8; }
+  section { margin-bottom: 1.8rem; }
+  h2 { font-size: 1.12rem; text-transform: uppercase; letter-spacing: .06em; color: #1d4ed8; border-bottom: 1px solid #e2e8f0; padding-bottom: .35rem; margin-bottom: 1rem; }
+  .summary { color: #475569; }
+  .item { margin-bottom: 1.15rem; }
+  .row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .35rem 1rem; }
+  h3 { font-size: 1rem; }
+  .meta { font-size: .85rem; color: #475569; }
+  .sub { font-size: .88rem; color: #1d4ed8; margin-bottom: .3rem; }
+  ul { padding-left: 1.2rem; color: #475569; font-size: .93rem; }
+  li { margin-bottom: .28rem; }
+  .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .85rem; }
+  .skills div { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; padding: .85rem 1rem; font-size: .9rem; }
+  .skills strong { display: block; }
+  footer { border-top: 1px solid #e2e8f0; padding-top: 1rem; text-align: center; font-size: .82rem; color: #475569; }
+  @media (max-width: 640px) { .container { padding: 1.35rem; } h1 { font-size: 1.65rem; } }
+  @media print { body { background: #fff; padding: 0; font-size: 12px; } .container { border: none; box-shadow: none; padding: 0; } .actions, footer { display: none; } }
+</style>
 </head>
 <body>
-  <main class="container">
-    <header>
-      <div class="header-main">
-        <h1>Jihane Marzaq</h1>
-        <p class="subtitle">Élève ingénieure Data Engineering &amp; Intelligence Artificielle</p>
-        <div class="contact">
-          <span>Salé, Maroc</span>
-          <a href="tel:+212655356017">+212 655 356 017</a>
-          <a href="mailto:jihanemarzaq92@gmail.com">jihanemarzaq92@gmail.com</a>
-          <a href="https://linkedin.com/in/jihane-marzaq-823b09269" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/jihane-marzaq" target="_blank" rel="noopener">GitHub</a>
-        </div>
-      </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="cv.pdf" download>Télécharger le PDF</a>
-        <button class="btn btn-secondary" onclick="window.print()">Imprimer</button>
-      </div>
-    </header>
+<main class="container">
 
-    <section>
-      <h2>Profil</h2>
-      <p class="summary">
-        Élève ingénieure en dernière année à l'ENSA Safi, spécialisée en Data Engineering.
-        Expérience pratique en ingestion batch et streaming, pipelines ETL/ELT, orchestration et
-        transformation de données avec Kafka, Airflow, dbt et BigQuery. À la recherche d'un
-        stage PFE de 6 mois en Data Engineering ou IA.
-      </p>
-    </section>
+  <header>
+    <h1>Jihane Marzaq</h1>
+    <p class="subtitle">Élève ingénieure Data Engineering &amp; Intelligence Artificielle</p>
+    <div class="contact">
+      <span>Salé, Maroc</span>
+      <a href="tel:+212655356017">+212 655 356 017</a>
+      <a href="mailto:jihanemarzaq92@gmail.com">jihanemarzaq92@gmail.com</a>
+      <a href="https://www.linkedin.com/in/jihane-marzaq-823b09269" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/jihane-marzaq" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="actions">
+      <a class="btn primary" href="cv.pdf" download>Télécharger le PDF</a>
+      <button class="btn secondary" onclick="window.print()">Imprimer</button>
+    </div>
+  </header>
 
-    <section>
-      <h2>Formation</h2>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">École Nationale des Sciences Appliquées (ENSA), Safi</span>
-          <span class="item-meta">2024 – Présent | Safi, Maroc</span>
-        </div>
-        <div class="item-sub">Cycle ingénieur : Data Engineering &amp; Intelligence Artificielle</div>
-      </div>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">École Nationale des Sciences Appliquées (ENSA), Safi</span>
-          <span class="item-meta">2022 – 2024 | Safi, Maroc</span>
-        </div>
-        <div class="item-sub">Cycle préparatoire intégré</div>
-      </div>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Lycée Abu Baker Lkadiri</span>
-          <span class="item-meta">2022 | Salé, Maroc</span>
-        </div>
-        <div class="item-sub">Baccalauréat scientifique, Mention Très Bien</div>
-      </div>
-    </section>
+  <section>
+    <h2>Profil</h2>
+    <p class="summary">Élève ingénieure en dernière année à l'ENSA Safi, spécialisée en Data Engineering. Expérience pratique en ingestion batch et streaming, pipelines ETL/ELT, orchestration et transformation de données avec Kafka, Airflow, dbt et BigQuery. À la recherche d'un stage PFE de 6 mois en Data Engineering ou IA.</p>
+  </section>
 
-    <section>
-      <h2>Expériences Professionnelles</h2>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Stage PFA : Plateforme ML temps réel de détection de fraudes (FraudGuard)</span>
-          <span class="item-meta">2026 | Maroc</span>
-        </div>
-        <div class="item-sub">Data Engineering &amp; Machine Learning</div>
-        <ul>
-          <li>Conçu un pipeline d'ingestion en streaming (Kafka Producer/Consumer) chargeant les transactions IEEE-CIS dans BigQuery.</li>
-          <li>Construit les tables et features avec dbt ; géré le feature store Feast (BigQuery en offline, Redis en online).</li>
-          <li>Entraîné un modèle XGBoost sur données déséquilibrées, ajusté le seuil de décision (précision/rappel) et assuré le suivi avec MLflow.</li>
-          <li>Exposé le modèle via FastAPI testée (pytest), conteneurisée (Docker), déployée sur Render avec un dashboard Streamlit.</li>
-        </ul>
-      </div>
+  <section>
+    <h2>Formation</h2>
+    <div class="item">
+      <div class="row"><h3>École Nationale des Sciences Appliquées (ENSA), Safi</h3><span class="meta">2024 – Présent | Safi, Maroc</span></div>
+      <p class="sub">Cycle ingénieur : Data Engineering &amp; Intelligence Artificielle</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>École Nationale des Sciences Appliquées (ENSA), Safi</h3><span class="meta">2022 – 2024 | Safi, Maroc</span></div>
+      <p class="sub">Cycle préparatoire intégré</p>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Lycée Abu Baker Lkadiri</h3><span class="meta">2022 | Salé, Maroc</span></div>
+      <p class="sub">Baccalauréat scientifique, Mention Très Bien</p>
+    </div>
+  </section>
 
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Stage d'observation : OCP</span>
-          <span class="item-meta">2024 – 2025 | Safi, Maroc</span>
-        </div>
-        <div class="item-sub">Intelligence Artificielle</div>
-        <ul>
-          <li>Développé un chatbot d'aide aux techniciens pour le suivi des tickets helpdesk, intégré à un système de type Jira.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Stage de développement web : Yancode Academy</span>
-          <span class="item-meta">2023 | Maroc</span>
-        </div>
-        <div class="item-sub">Développement web</div>
-        <ul>
-          <li>Conçu et développé un site web (HTML, CSS, JavaScript) en autonomie.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Projets</h2>
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">DataSentinel : Surveillance de la qualité des données e-commerce</span>
-          <span class="item-meta">2026</span>
-        </div>
-        <div class="item-sub">Python, PostgreSQL, BigQuery, dbt, Apache Airflow, Docker, architecture Medallion</div>
-        <ul>
-          <li>Développé un pipeline ELT (PostgreSQL vers BigQuery, dataset Olist) avec contrôles qualité (nulls, doublons, intégrité).</li>
-          <li>Modélisé les données avec dbt (architecture Medallion Bronze/Silver/Gold) et orchestré le workflow avec Airflow.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Chat with PDF : Application RAG locale de questions-réponses</span>
-          <span class="item-meta">2026</span>
-        </div>
-        <div class="item-sub">Python, LangChain, Ollama, Qwen 2.5, Nomic Embed Text, ChromaDB, PyPDF</div>
-        <ul>
-          <li>Conçu un pipeline RAG : extraction PDF, chunking, embeddings Nomic, indexation ChromaDB et recherche par similarité.</li>
-          <li>Généré des réponses contextualisées avec Qwen 2.5 3B en local via Ollama (sans API payante), avec citation des sources.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">Pipeline ETL automatisé données météo</span>
-          <span class="item-meta">2025</span>
-        </div>
-        <div class="item-sub">Airflow, Python, API REST, Pandas</div>
-        <ul>
-          <li>Orchestré avec Airflow la collecte quotidienne (API REST), la transformation (Pandas) et l'historisation CSV.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">AURA : Plateforme de coaching personnalisé par l'IA</span>
-          <span class="item-meta">2025</span>
-        </div>
-        <div class="item-sub">NLP, spaCy, Sentence-BERT, Random Forest, API Gemini, Llama 3.1, Next.js, Node.js, MongoDB</div>
-        <ul>
-          <li>Développé le module NLP d'évaluation (spaCy, Sentence-BERT, Random Forest) et intégré l'API Gemini (prompt structuré).</li>
-          <li>Contribué à l'application full-stack (Next.js, Node.js, MongoDB) avec retours générés par Llama 3.1 via Groq.</li>
-        </ul>
-      </div>
-
-      <div class="item">
-        <div class="item-header">
-          <span class="item-title">AVATAR : Plateforme IoT de suivi de patients asthmatiques</span>
-          <span class="item-meta">2025</span>
-        </div>
-        <div class="item-sub">IoT, FastAPI, Fuzzy C-Means, PostgreSQL</div>
-        <ul>
-          <li>Conçu une plateforme ingérant en continu les données d'un bracelet vers FastAPI, classifiant le risque en temps réel (Fuzzy C-Means), stockant dans PostgreSQL et déclenchant des alertes e-mail/SMS.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Compétences Techniques</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <strong>Data Engineering</strong>
-          Apache Kafka, Airflow, dbt, ETL/ELT, Feast, architecture Medallion, Spark, Databricks, API REST, web scraping
-        </div>
-        <div class="skill-card">
-          <strong>IA, LLM &amp; NLP</strong>
-          RAG, LangChain, Ollama, LLM (Gemini, Llama 3.1), prompt engineering, spaCy, Sentence-BERT
-        </div>
-        <div class="skill-card">
-          <strong>Machine Learning</strong>
-          Scikit-learn, XGBoost, Random Forest, K-Means, Fuzzy C-Means, LSTM, MLflow, EDA
-        </div>
-        <div class="skill-card">
-          <strong>Bases de données</strong>
-          SQL, PostgreSQL, BigQuery, MongoDB, Redis, ChromaDB
-        </div>
-        <div class="skill-card">
-          <strong>Développement &amp; Visualisation</strong>
-          Python (Pandas, NumPy), FastAPI, pytest, TypeScript/JavaScript (Next.js, Node.js), Java, C, PHP, Shell, Power BI, Streamlit
-        </div>
-        <div class="skill-card">
-          <strong>Cloud, DevOps &amp; Méthodes</strong>
-          Google Cloud Platform (BigQuery), Docker, Git, GitHub, CI/CD, Agile Scrum
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Certifications &amp; Langues</h2>
+  <section>
+    <h2>Expériences Professionnelles</h2>
+    <div class="item">
+      <div class="row"><h3>Stage PFA : Plateforme ML temps réel de détection de fraudes (FraudGuard)</h3><span class="meta">2026 | Maroc</span></div>
+      <p class="sub">Data Engineering &amp; Machine Learning</p>
       <ul>
-        <li><strong>Certifications &amp; activités :</strong> Microsoft Azure Data Fundamentals (DP-900) ; Scrum (Agile) ; hackathons.</li>
-        <li><strong>Langues :</strong> Arabe (natif) ; Français (courant) ; Anglais (intermédiaire).</li>
+        <li>Conçu un pipeline d'ingestion en streaming (Kafka Producer/Consumer) chargeant les transactions IEEE-CIS dans BigQuery</li>
+        <li>Construit les tables et features avec dbt ; géré le feature store Feast (BigQuery en offline, Redis en online)</li>
+        <li>Entraîné un modèle XGBoost sur données déséquilibrées, ajusté le seuil de décision (précision/rappel), suivi avec MLflow</li>
+        <li>Exposé le modèle via FastAPI testée (pytest), conteneurisée (Docker), déployée sur Render ; dashboard Streamlit</li>
       </ul>
-    </section>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Stage d'observation : OCP</h3><span class="meta">2024 – 2025 | Safi, Maroc</span></div>
+      <p class="sub">Intelligence Artificielle</p>
+      <ul>
+        <li>Développé un chatbot d'aide aux techniciens pour le suivi des tickets helpdesk, intégré à un système de type Jira</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Stage de développement web : Yancode Academy</h3><span class="meta">2023 | Maroc</span></div>
+      <p class="sub">Développement web</p>
+      <ul>
+        <li>Conçu et développé un site web (HTML, CSS, JavaScript) en autonomie</li>
+      </ul>
+    </div>
+  </section>
 
-    <footer>
-      Jihane Marzaq — Portfolio &amp; CV en ligne
-    </footer>
-  </main>
-</body>
-</html>
+  <section>
+    <h2>Projets</h2>
+    <div class="item">
+      <div class="row"><h3>DataSentinel : Surveillance de la qualité des données e-commerce</h3><span class="meta">2026</span></div>
+      <p class="sub">Python, PostgreSQL, BigQuery, dbt, Apache Airflow, Docker, architecture Medallion</p>
+      <ul>
+        <li>Développé un pipeline ELT (PostgreSQL vers BigQuery, dataset Olist) avec contrôles qualité (nulls, doublons, intégrité)</li>
+        <li>Modélisé les données avec dbt (architecture Medallion Bronze/Silver/Gold) et orchestré le workflow avec Airflow</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Chat with PDF : Application RAG locale de questions-réponses sur documents</h3><span class="meta">2026</span></div>
+      <p class="sub">Python, LangChain, Ollama, Qwen 2.5, Nomic Embed Text, ChromaDB, PyPDF</p>
+      <ul>
+        <li>Conçu un pipeline RAG : extraction PDF, chunking, embeddings Nomic, indexation ChromaDB, recherche par similarité</li>
+        <li>Généré des réponses contextualisées avec Qwen 2.5 3B en local via Ollama (sans API payante), avec citation des sources</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>Pipeline ETL automatisé : données météo</h3><span class="meta">2025</span></div>
+      <p class="sub">Airflow, Python, API REST, Pandas</p>
+      <ul>
+        <li>Orchestré avec Airflow la collecte quotidienne (API REST), la transformation (Pandas) et l'historisation CSV</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>AURA : Plateforme de coaching personnalisé par l'IA</h3><span class="meta">2025</span></div>
+      <p class="sub">NLP, spaCy, Sentence-BERT, Random Forest, API Gemini, Llama 3.1, Next.js, Node.js, MongoDB</p>
+      <ul>
+        <li>Développé le module NLP d'évaluation (spaCy, Sentence-BERT, Random Forest) et intégré l'API Gemini (prompt structuré)</li>
+        <li>Contribué à l'application full-stack (Next.js, Node.js, MongoDB) avec retours générés par Llama 3.1 via Groq</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="row"><h3>AVATAR : Plateforme IoT de suivi de patients asthmatiques</h3><span class="meta">2025</span></div>
+      <p class="sub">IoT, FastAPI, Fuzzy C-Means, PostgreSQL</p>
+      <ul>
+        <li>Conçu une plateforme ingérant en continu les données d'un bracelet vers FastAPI, classifiant le risque en temps réel (Fuzzy C-Means), stockant dans PostgreSQL et déclenchant des alertes e-mail/SMS</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Compétences Techniques</h2>
+    <div class="skills">
+      <div><strong>Data Engineering</strong>Apache Kafka, Airflow, dbt, ETL/ELT, Feast, architecture Medallion, Spark, Databricks, API REST, web scraping</div>
+      <div><strong>IA, LLM &amp; NLP</strong>RAG, LangChain, Ollama, LLM (Gemini, Llama 3.1), prompt engineering, spaCy, Sentence-BERT</div>
+      <div><strong>Machine Learning</strong>Scikit-learn, XGBoost, Random Forest, K-Means, Fuzzy C-Means, LSTM, MLflow, EDA</div>
+      <div><strong>Bases de données</strong>SQL, PostgreSQL, BigQuery, MongoDB, Redis, ChromaDB</div>
+      <div><strong>Développement &amp; Visualisation</strong>Python (Pandas, NumPy), FastAPI, pytest, TypeScript/JavaScript (Next.js, Node.js), Java, C, PHP, Shell, Power BI, Streamlit</div>
+      <div><strong>Cloud, DevOps &amp;
